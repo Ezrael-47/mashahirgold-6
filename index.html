@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6f0">
+  <meta name="description" content="مشاهیر گلد — طلای دست‌ساز، نرم و به رنگ خودت، از اهواز.">
+  <title>مشاهیر گلد | نرم، درست، به رنگ خودت</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+    <span class="blob blob-d"></span>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="در حال بارگذاری">
+    <div class="loader-inner">
+      <span class="loader-blob" aria-hidden="true"></span>
+      <span class="loader-brand">مشاهیر <b>گلد</b></span>
+      <span class="loader-caption">یه لحظه، داره می‌درخشه…</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>مشاهیر <b>گلد</b></span>
+    </a>
+
+    <nav>
+      <a href="#collection">کالکشن</a>
+      <a href="#story">قصه</a>
+      <a href="#contact">دیدار</a>
+    </nav>
+
+    <a class="header-cta" href="https://www.instagram.com/mashahirgold/"
+       target="_blank" rel="noopener noreferrer">
+      اینستاگرام <span>↗</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="badge"><i></i> زرگری دست‌ساز · اهواز</span>
+
+        <h1 class="hero-title">
+          نرم،<br>
+          درست،<br>
+          به رنگ <em>خودت</em>.
+        </h1>
+
+        <p class="hero-lede">
+          قطعه‌های دست‌ساز برای روزهای آرام؛
+          طلا، با سلیقه‌ی تو، از مشاهیر گلد.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">
+            دیدن کالکشن <span>↓</span>
+          </a>
+          <a class="btn btn-soft" href="#story">قصه‌ی ما</a>
+        </div>
+
+        <ul class="pills">
+          <li>طلا ۱۸ عیار</li>
+          <li>ساخت دستی</li>
+          <li>سفارشی‌سازی</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-frame">
+          <img src="Logo1.png" alt="نشانه‌ی مشاهیر گلد"
+               onerror="this.style.opacity='0'">
+        </div>
+
+        <span class="hero-dot dot-pink" aria-hidden="true"></span>
+        <span class="hero-dot dot-mint" aria-hidden="true"></span>
+        <span class="hero-dot dot-sky" aria-hidden="true"></span>
+
+        <span class="hero-spark s1" aria-hidden="true">✦</span>
+        <span class="hero-spark s2" aria-hidden="true">✦</span>
+        <span class="hero-spark s3" aria-hidden="true">✦</span>
+
+        <span class="hero-sticker">ساخته‌شده<br>برای تو</span>
+      </div>
+
+      <div class="hero-meta">
+        <span>اهواز · گلستان، نبش دی</span>
+        <span id="persian-clock">…</span>
+        <span>هر قطعه، یک امضا</span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>نرم و درست</span><i>✦</i>
+        <span>ساخته‌شده برای تو</span><i>✦</i>
+        <span>طلا ۱۸ عیار</span><i>✦</i>
+        <span>اهواز · گلستان</span><i>✦</i>
+        <span>مشاهیر گلد</span><i>✦</i>
+        <span>نرم و درست</span><i>✦</i>
+        <span>ساخته‌شده برای تو</span><i>✦</i>
+        <span>طلا ۱۸ عیار</span><i>✦</i>
+        <span>اهواز · گلستان</span><i>✦</i>
+        <span>مشاهیر گلد</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="collection section" id="collection">
+      <header class="section-head reveal">
+        <div>
+          <span class="badge"><i></i> کالکشن امروز</span>
+          <h2>چی <em>می‌پوشی</em> امروز؟</h2>
+        </div>
+        <p>
+          هر قطعه یک حال و هوا؛<br>
+          کدوم به تو نزدیک‌تره؟
+        </p>
+      </header>
+
+      <div class="toolbar reveal">
+        <div class="filters">
+          <button class="filter active" data-category="همه">همه</button>
+          <button class="filter" data-category="انگشتر">انگشتر</button>
+          <button class="filter" data-category="گردنبند">گردنبند</button>
+          <button class="filter" data-category="دستبند">دستبند</button>
+          <button class="filter" data-category="گوشواره">گوشواره</button>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search"
+                 placeholder="دنبال چی می‌گردی؟"
+                 aria-label="جست‌وجوی محصولات">
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <p class="empty-message" id="empty-message" hidden>
+        <span class="empty-icon" aria-hidden="true">✦</span>
+        چیزی پیدا نشد؛ یه عبارت دیگه امتحان کن.
+      </p>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-card reveal">
+        <span class="badge"><i></i> قصه‌ی ما</span>
+        <h2>کمتر،<br>اما <em>درست‌تر</em>.</h2>
+        <p>
+          ما به شلوغی باور نداریم. به قطعه‌ای باور داریم که سال‌ها بماند،
+          با پوست و روزهایت بسازد و هر بار پوشیدنش حس تازه‌ای بدهد.
+          اینجا کسی عجله‌ات نمی‌اندازد؛ وقت داری انتخاب کنی.
+        </p>
+        <span class="story-signature">— مشاهیر گلد · اهواز</span>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-info reveal">
+        <span class="badge"><i></i> دیدار</span>
+        <h2>منتظرت<br>در <em>اهواز</em>یم.</h2>
+        <p class="address">
+          <span class="address-key">نشانی</span>
+          گلستان، نبش خیابان دی
+        </p>
+
+        <div class="contact-actions">
+          <a class="contact-link"
+             href="https://www.google.com/maps/search/?api=1&query=Ahvaz%20Golestan%20Dey%20Street"
+             target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">📍</span>
+            مسیریابی روی نقشه
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="contact-link"
+             href="https://www.instagram.com/mashahirgold/"
+             target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">📷</span>
+            ما را در اینستاگرام ببین
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="map-box reveal">
+        <iframe
+          title="نقشه‌ی محدوده‌ی مشاهیر گلد در اهواز"
+          src="https://www.google.com/maps?q=Ahvaz%20Golestan%20Dey%20Street&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <span class="map-tag">مشاهیر گلد · اهواز</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>مشاهیر <b>گلد</b></span>
+    </a>
+    <span>اهواز، گلستان — نبش دی</span>
+    <span>هر انتخاب، یک امضا.</span>
+  </footer>
+</body>
+</html>
